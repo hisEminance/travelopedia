@@ -1,0 +1,10 @@
+{
+  "destination": [
+    {
+      "id": 2,
+      "city": "Chicag",
+      "country": "USA",
+      "daysNeeded": 5
+    }
+  ]
+}
