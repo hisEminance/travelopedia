@@ -1,5 +1,4 @@
 import {createApi, fetchBaseQuery} from "@reduxjs/toolkit/query/react";
-import AddDestination from "../components/AddDestination";
 
 export const destinationApi = createApi({
     "reducerPath": "apidestination",

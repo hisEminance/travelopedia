@@ -2,11 +2,11 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 export const randomDestinationApi = createApi({
   reducerPath: "apiRandomDestination",
-  baseQuery: fetchBaseQuery({ baseUrl: "https://random-data-api.com/api/v2/" }),
+  baseQuery: fetchBaseQuery({ baseUrl: "https://randomuser.me/" }),
   endpoints: (builder) => ({
     getRandomDestination: builder.query({
       query: () => ({
-        url: "addresses",
+        url: "api",
         method: "GET",
       }),
     }),
