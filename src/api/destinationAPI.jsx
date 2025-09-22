@@ -31,11 +31,10 @@ export const destinationApi = createApi({
             invalidatesTags: ["Destinations"],
         }),
         deleteDestination: builder.mutation({
-            query:({id})=> ({
-                url: `destination/${id}`,
-                method:"DELETE",
-                body: id,
-            }),
+             query: ({ id }) => ({
+             url: `destination/${id}`,
+             method: "DELETE",
+        }),
             invalidatesTags: ["Destinations"],
         }),
     }),

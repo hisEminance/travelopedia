@@ -12,4 +12,4 @@ function DestinationIndex() {
   )
 }
 
-export default DestinationIndex
+export default DestinationIndex;

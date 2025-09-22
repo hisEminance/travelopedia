@@ -12,18 +12,16 @@ function AddDestination() {
     e.preventDefault();
 
     addDestination({
-      id: Math.random() * 100,
-      city: newCity,
-      country: newCountry,
+      id: Date.now(),
+      city: newCity.trim(),
+      country: newCountry.trim(),
       daysNeeded: parseInt(Math.random() * 10) + 1,
     });
 
     setNewCity("");
     setNewCountry("");
   };
-console.log(">>> Input import:", Input);
-console.log("typeof Input:", typeof Input);
-console.log("Input keys:", Input && Object.keys(Input));
+
   return (
     <div className="p-4 border">
       <form onSubmit={handleSubmit}>
